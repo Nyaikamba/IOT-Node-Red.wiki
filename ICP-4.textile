@@ -2,7 +2,8 @@ This ICP was based on learning Node Red.
 I started with a basic simple flow which we advanced to make a Twitter bot. We started off with an injection node containing a timestamp. I then added open weather nodes after installing necessary libraries. After this, I created a function that converted the information derived from the open weather node to text that could be sent out through an output node. We then added a social node to send out the same information to Twitter. 
 
 Below is a sample tweet sent out.
-!https://github.com/Nyaikamba/IOT-Node-Red/blob/master/Twitter.PNG!
+!https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%204/Twitter.PNG!
+
 
 Here is the flow diagram as represented on Node Red
-!https://github.com/Nyaikamba/IOT-Node-Red/blob/master/Node-red%20flow.PNG!
+!https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%204/Node-red%20flow.PNG!
