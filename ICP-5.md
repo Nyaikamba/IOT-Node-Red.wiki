@@ -1,6 +1,7 @@
 #  EXPLORING NODES & MESSAGE PROTOCOLS ON NodeRED
 
-**IOT Continuation of Node Red Learning## **
+**IOT Continuation of Node Red Learning**
+
 During the lesson, we covered in detail about, basic input nodes, basic output nodes, social nodes and basic function nodes. We covered in detail what each of their functions were and their intended use. 
 
 IMPORTANT NODES.
@@ -48,4 +49,25 @@ Below is a demonstration of the change node demo in use and the output through t
 
 **4. Extra**
 Also worked on http input and output nodes as shown in the sample flow from the lecture notes. Below is a demonstration of the nodes in use and the output displayed to the URL created.
+![](https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%205/http%20flow.PNG)
+![](https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%205/http%20output.PNG)
+
+**5. ICP 5 - Sensor Tag**
+Sensor Tag is an IOT demo kit that combines sensor data with cloud connectivity. The ICP was to create a use case on sensor tag. 
+
+The flow diagram was easy to recreate but I encountered problems trying to get sensor tag to work on my computer. Upon further review it was noted that sensor tag was not supported on windows as shown below. 
+![](https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%205/Error.PNG)
+
+Despite various attempts to fix this problem or find a solution, it was not possible to do so. Currently searching for a way to facilitate sensor tag on windows. This was the biggest problem encountered. 
+
+Below is a flow diagram of the ICP that was put together for this section 
+![](https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%205/ICP%20Flow.PNG)
+
+**GOALS**
+1. Find solution to sensor tag windows problem
+2. Find alternative way to use sensor tag to display data eg using the app and uploading data to cloud.
+3. Complete ICP 5 fully
+
+
+
 
