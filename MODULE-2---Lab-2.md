@@ -24,8 +24,11 @@ Below is the code logic used for this app to function as specified.
 The next part included sending notifications when the LED is turned on or off. Unfortunately, how this was to be done was very unclear even after asking for clarification. I implemented a simple push notification that showed a notification in the middle of the screen to let you know once the button is pressed and the LED is either on or off. 
 
 Here is what that looked like.
+
 LED on
 ![](https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%2010/Screenshot_20181026-123321.jpg)
 
 LED Off
 ![](https://github.com/Nyaikamba/IOT-Node-Red/blob/master/ICP%2010/Screenshot_20181026-123324.jpg)
+
+At this point, the class session was over and we completed the remaining part outside class. Here is a link to the completed ICP https://github.com/ocampossoto/CS490Iot/wiki/Lesson-10?fbclid=IwAR1ZlDKb-t2Vke2VMt7UIiQXNXoqklWJdzT2L9J4Cy19I-5e2Vpt0Swvq6c 
